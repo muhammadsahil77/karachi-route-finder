@@ -50,7 +50,7 @@ class _KarachiRouteFinderAppState extends State<KarachiRouteFinderApp> {
   void initState() { super.initState(); routesFuture = loadRoutes(); }
 
   Future<List<BusRoute>> loadRoutes() async {
-    final raw = await rootBundle.loadString('assets/routes.json');
+    final raw = await rootBundle.loadString('routes.json');
     final data = jsonDecode(raw) as Map<String, dynamic>;
     return (data['routes'] as List)
       .map((e) => BusRoute.fromJson(Map<String, dynamic>.from(e))).toList();
