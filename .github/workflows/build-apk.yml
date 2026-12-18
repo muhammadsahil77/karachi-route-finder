@@ -18,10 +18,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Extract project ZIP
-        run: |
-          unzip -o karachi_route_finder_flutter_v1_phone_build.zip
-
       - name: Locate Flutter project
         run: |
           PROJECT_DIR=$(find . -name pubspec.yaml -not -path './.git/*' | head -n 1 | xargs dirname)
