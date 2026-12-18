@@ -1,0 +1,16 @@
+name: karachi_route_finder
+description: Karachi bus route guide with English and Urdu interface.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/routes.json

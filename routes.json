@@ -1,0 +1,573 @@
+{
+  "app": "Karachi Route Finder",
+  "version": 3,
+  "language": [
+    "en",
+    "ur"
+  ],
+  "routes": [
+    {
+      "route_id": "D-7",
+      "bus_number": "D-7",
+      "starting_point": "Landhi Majeed Colony 2",
+      "ending_point": "New Sabzi Mandi",
+      "stop_count": 24,
+      "numbering_policy": "Corrected sequential order 1-24 as confirmed by user",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Landhi Majeed Colony 2"
+        },
+        {
+          "order": 2,
+          "name": "Muzaffarabad Colony"
+        },
+        {
+          "order": 3,
+          "name": "Social Security Hospital"
+        },
+        {
+          "order": 4,
+          "name": "Gul Ahmed Textile"
+        },
+        {
+          "order": 5,
+          "name": "Dawood Chowrangi"
+        },
+        {
+          "order": 6,
+          "name": "Quaidabad"
+        },
+        {
+          "order": 7,
+          "name": "Malir 15"
+        },
+        {
+          "order": 8,
+          "name": "Kala Board"
+        },
+        {
+          "order": 9,
+          "name": "Malir Halt"
+        },
+        {
+          "order": 10,
+          "name": "Airport"
+        },
+        {
+          "order": 11,
+          "name": "Star Gate"
+        },
+        {
+          "order": 12,
+          "name": "Colony Gate"
+        },
+        {
+          "order": 13,
+          "name": "Natha Khan"
+        },
+        {
+          "order": 14,
+          "name": "Drigh Road"
+        },
+        {
+          "order": 15,
+          "name": "Labour Camp"
+        },
+        {
+          "order": 16,
+          "name": "Johar Mor"
+        },
+        {
+          "order": 17,
+          "name": "Aladdin"
+        },
+        {
+          "order": 18,
+          "name": "NIPA Chowrangi"
+        },
+        {
+          "order": 19,
+          "name": "Gulshan Chowrangi"
+        },
+        {
+          "order": 20,
+          "name": "Fazal Mall / Lucky One"
+        },
+        {
+          "order": 21,
+          "name": "Sohrab Goth"
+        },
+        {
+          "order": 22,
+          "name": "Al-Asif Square"
+        },
+        {
+          "order": 23,
+          "name": "Punjab Adda"
+        },
+        {
+          "order": 24,
+          "name": "New Sabzi Mandi"
+        }
+      ]
+    },
+    {
+      "route_id": "C-1",
+      "bus_number": "C-1",
+      "starting_point": "Saddar",
+      "ending_point": "Abdullah Goth",
+      "stop_count": 26,
+      "numbering_policy": "Stop sequence transcribed from poster; printed number 14 is absent and Abdullah Goth is unnumbered in the image",
+      "stops": [
+        {
+          "order": 1,
+          "printed_number": "01",
+          "name": "Saddar"
+        },
+        {
+          "order": 2,
+          "printed_number": "02",
+          "name": "Lucky Star"
+        },
+        {
+          "order": 3,
+          "printed_number": "03",
+          "name": "Regent Plaza"
+        },
+        {
+          "order": 4,
+          "printed_number": "04",
+          "name": "Jinnah Hospital"
+        },
+        {
+          "order": 5,
+          "printed_number": "05",
+          "name": "Kala Pul"
+        },
+        {
+          "order": 6,
+          "printed_number": "06",
+          "name": "Defence Mor"
+        },
+        {
+          "order": 7,
+          "printed_number": "07",
+          "name": "Akhtar Colony"
+        },
+        {
+          "order": 8,
+          "printed_number": "08",
+          "name": "Qayyumabad"
+        },
+        {
+          "order": 9,
+          "printed_number": "09",
+          "name": "Godam Chowrangi"
+        },
+        {
+          "order": 10,
+          "printed_number": "10",
+          "name": "Chamra Chowrangi"
+        },
+        {
+          "order": 11,
+          "printed_number": "11",
+          "name": "Vita Chowrangi"
+        },
+        {
+          "order": 12,
+          "printed_number": "12",
+          "name": "Bilal Colony"
+        },
+        {
+          "order": 13,
+          "printed_number": "13",
+          "name": "Singer Chowrangi"
+        },
+        {
+          "order": 14,
+          "printed_number": "15",
+          "name": "K Area"
+        },
+        {
+          "order": 15,
+          "printed_number": "16",
+          "name": "Dar-ul-Uloom"
+        },
+        {
+          "order": 16,
+          "printed_number": "17",
+          "name": "36-B"
+        },
+        {
+          "order": 17,
+          "printed_number": "18",
+          "name": "Zaman Abad"
+        },
+        {
+          "order": 18,
+          "printed_number": "19",
+          "name": "Landhi No. 4"
+        },
+        {
+          "order": 19,
+          "printed_number": "20",
+          "name": "Barber Market"
+        },
+        {
+          "order": 20,
+          "printed_number": "21",
+          "name": "89"
+        },
+        {
+          "order": 21,
+          "printed_number": "22",
+          "name": "Dawood Chowrangi"
+        },
+        {
+          "order": 22,
+          "printed_number": "23",
+          "name": "Quaidabad"
+        },
+        {
+          "order": 23,
+          "printed_number": "24",
+          "name": "Manzil Pump"
+        },
+        {
+          "order": 24,
+          "printed_number": "25",
+          "name": "Bhains Colony Mor"
+        },
+        {
+          "order": 25,
+          "printed_number": "26",
+          "name": "Shah Latif Town"
+        },
+        {
+          "order": 26,
+          "printed_number": null,
+          "name": "Abdullah Goth"
+        }
+      ]
+    },
+    {
+      "route_id": "D-11",
+      "bus_number": "D-11",
+      "bus_name": "D-11",
+      "starting_point": "Qayyumabad",
+      "starting_point_ur": "قیوم آباد",
+      "ending_point": "Ittehad Town",
+      "ending_point_ur": "اتحاد ٹاؤن",
+      "stop_count": 34,
+      "route_direction": "Qayyumabad to Ittehad Town",
+      "vehicle_type_label": "D-11",
+      "vehicle_type_note": "Do not display 'Mini Bus' as the route or bus name, per user instruction.",
+      "numbering_policy": "Sequential order 1-34 follows the poster. Ittehad Town is included as stop 34 although shown without a numbered circle.",
+      "source_note": "Transcribed from the user-provided D-11 poster. English names are transliterations; spelling can be refined if needed.",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Qayyumabad",
+          "name_ur": "قیوم آباد"
+        },
+        {
+          "order": 2,
+          "name": "Bilal Chowrangi",
+          "name_ur": "بلال چورنگی"
+        },
+        {
+          "order": 3,
+          "name": "Chamra Chowrangi",
+          "name_ur": "چمڑا چورنگی"
+        },
+        {
+          "order": 4,
+          "name": "Sharafi Goth",
+          "name_ur": "شرافی گوٹھ"
+        },
+        {
+          "order": 5,
+          "name": "Malir Area",
+          "name_ur": "ملیر ایریا"
+        },
+        {
+          "order": 6,
+          "name": "Manshera Colony",
+          "name_ur": "مانسہرہ کالونی"
+        },
+        {
+          "order": 7,
+          "name": "Dawood Chowrangi",
+          "name_ur": "داود چورنگی"
+        },
+        {
+          "order": 8,
+          "name": "Quaidabad",
+          "name_ur": "قائد آباد"
+        },
+        {
+          "order": 9,
+          "name": "Malir 15",
+          "name_ur": "ملیر 15"
+        },
+        {
+          "order": 10,
+          "name": "Kala Board",
+          "name_ur": "کالا بورڈ"
+        },
+        {
+          "order": 11,
+          "name": "Malir Halt",
+          "name_ur": "ملیر ہالٹ"
+        },
+        {
+          "order": 12,
+          "name": "Airport",
+          "name_ur": "ایئرپورٹ"
+        },
+        {
+          "order": 13,
+          "name": "Star Gate",
+          "name_ur": "اسٹار گیٹ"
+        },
+        {
+          "order": 14,
+          "name": "Colony Gate",
+          "name_ur": "کالونی گیٹ"
+        },
+        {
+          "order": 15,
+          "name": "Natha Khan",
+          "name_ur": "نتھا خان"
+        },
+        {
+          "order": 16,
+          "name": "Drigh Road",
+          "name_ur": "ڈرگ روڈ"
+        },
+        {
+          "order": 17,
+          "name": "Karsaz",
+          "name_ur": "کارساز"
+        },
+        {
+          "order": 18,
+          "name": "National Stadium",
+          "name_ur": "نیشنل اسٹیڈیم"
+        },
+        {
+          "order": 19,
+          "name": "Hassan Square",
+          "name_ur": "حسن اسکوائر"
+        },
+        {
+          "order": 20,
+          "name": "Gharibabad",
+          "name_ur": "غریب آباد"
+        },
+        {
+          "order": 21,
+          "name": "Liaquatabad 10",
+          "name_ur": "لیاقت آباد 10"
+        },
+        {
+          "order": 22,
+          "name": "No. 4",
+          "name_ur": "نمبر 4"
+        },
+        {
+          "order": 23,
+          "name": "Petrol Pump",
+          "name_ur": "پیٹرول پمپ"
+        },
+        {
+          "order": 24,
+          "name": "Nazimabad 2",
+          "name_ur": "ناظم آباد 2"
+        },
+        {
+          "order": 25,
+          "name": "Habib Bank",
+          "name_ur": "حبیب بینک"
+        },
+        {
+          "order": 26,
+          "name": "Waliqa",
+          "name_ur": "والیکا"
+        },
+        {
+          "order": 27,
+          "name": "SITE Police Station",
+          "name_ur": "سائٹ پولیس اسٹیشن"
+        },
+        {
+          "order": 28,
+          "name": "College Mor",
+          "name_ur": "کالج موڑ"
+        },
+        {
+          "order": 29,
+          "name": "Labour Square",
+          "name_ur": "لیبر اسکوائر"
+        },
+        {
+          "order": 30,
+          "name": "Rashidabad",
+          "name_ur": "رشید آباد"
+        },
+        {
+          "order": 31,
+          "name": "19-D",
+          "name_ur": "19-D"
+        },
+        {
+          "order": 32,
+          "name": "New Abadi 8,9",
+          "name_ur": "نئی آبادی 8،9"
+        },
+        {
+          "order": 33,
+          "name": "Khair Chowk",
+          "name_ur": "خیر چوک"
+        },
+        {
+          "order": 34,
+          "name": "Ittehad Town",
+          "name_ur": "اتحاد ٹاؤن"
+        }
+      ]
+    },
+    {
+      "route_id": "A-25",
+      "bus_number": "A-25",
+      "starting_point": "Abdullah Gabol Goth",
+      "starting_point_ur": "عبداللہ گبول گوٹھ",
+      "ending_point": "Yousuf Goth",
+      "ending_point_ur": "یوسف گوٹھ",
+      "stop_count": 23,
+      "route_direction": "Abdullah Gabol Goth to Yousuf Goth",
+      "source_note": "Transcribed from the user-provided stop list. Urdu stop names are preserved as supplied; English transliterations are for app search/display and may be refined.",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Abdullah Gabol Goth",
+          "name_ur": "عبداللہ گبول گوٹھ"
+        },
+        {
+          "order": 2,
+          "name": "New Sabzi Mandi",
+          "name_ur": "نیو سبزی منڈی"
+        },
+        {
+          "order": 3,
+          "name": "Punjab Adda",
+          "name_ur": "پنجاب اڈا"
+        },
+        {
+          "order": 4,
+          "name": "Al-Asif Square",
+          "name_ur": "الاسف اسکوائر"
+        },
+        {
+          "order": 5,
+          "name": "Sohrab Goth",
+          "name_ur": "سہراب گوٹھ"
+        },
+        {
+          "order": 6,
+          "name": "Water Pump",
+          "name_ur": "واٹر پمپ"
+        },
+        {
+          "order": 7,
+          "name": "Ayesha Manzil",
+          "name_ur": "عائشہ منزل"
+        },
+        {
+          "order": 8,
+          "name": "Karimabad",
+          "name_ur": "کریم آباد"
+        },
+        {
+          "order": 9,
+          "name": "Liaquatabad 10",
+          "name_ur": "لیاقت آباد 10"
+        },
+        {
+          "order": 10,
+          "name": "No. 4",
+          "name_ur": "نمبر 4"
+        },
+        {
+          "order": 11,
+          "name": "Petrol Pump",
+          "name_ur": "پٹرول پمپ"
+        },
+        {
+          "order": 12,
+          "name": "Nazimabad 2",
+          "name_ur": "ناظم آباد 2"
+        },
+        {
+          "order": 13,
+          "name": "Habib Bank",
+          "name_ur": "حبیب بینک"
+        },
+        {
+          "order": 14,
+          "name": "Wailank (spelling to confirm)",
+          "name_ur": "ویلنک"
+        },
+        {
+          "order": 15,
+          "name": "SITE Thana",
+          "name_ur": "سائٹ تھانہ"
+        },
+        {
+          "order": 16,
+          "name": "Labour Square",
+          "name_ur": "لیبر اسکوائر"
+        },
+        {
+          "order": 17,
+          "name": "Rashidabad",
+          "name_ur": "رشید آباد"
+        },
+        {
+          "order": 18,
+          "name": "Muhajir Camp 7",
+          "name_ur": "مہاجر کیمپ 7"
+        },
+        {
+          "order": 19,
+          "name": "19-D",
+          "name_ur": "19/ڈی"
+        },
+        {
+          "order": 20,
+          "name": "Ruby Cinema",
+          "name_ur": "روبی سینما"
+        },
+        {
+          "order": 21,
+          "name": "Mowachh Goth",
+          "name_ur": "مواچھ گوٹھ"
+        },
+        {
+          "order": 22,
+          "name": "Naval Colony",
+          "name_ur": "نیول کالونی"
+        },
+        {
+          "order": 23,
+          "name": "Yousuf Goth",
+          "name_ur": "یوسف گوٹھ"
+        }
+      ]
+    }
+  ],
+  "total_routes": 4,
+  "total_stops": 107
+}
