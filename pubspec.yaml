@@ -13,4 +13,4 @@ dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/routes.json
+    - routes.json
